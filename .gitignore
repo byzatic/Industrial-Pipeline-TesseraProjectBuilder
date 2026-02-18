@@ -1,0 +1,57 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IntelliJ IDEA ###
+.idea/*
+*.iws
+*.iml
+*.ipr
+dependency-reduced-pom.xml
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Locals for this project
+# Игнорировать .develop
+.develop
+# Игнорировать всё в .logs
+logs/*
+# Не игнорировать саму папку data/project
+!output/
+# Игнорировать всё в output (внутри неё)
+output/*
+# Игнорировать всё в input
+input/*
+# Игнорировать всё в input
+/src/main/resources/modules/services/*
+!/src/main/resources/modules/services/
+/src/main/resources/modules/shared/*
+!/src/main/resources/modules/shared/
+/src/main/resources/modules/workflow_routines/*
+!/src/main/resources/modules/workflow_routines/
+# Не игнорировать example.project.yml в input
+!input/example.project.yml
